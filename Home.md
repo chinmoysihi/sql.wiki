@@ -23,3 +23,14 @@
 ### Q7. Write q query to find all the employees whose salary is between 50000 to 100000.
 `SELECT * FROM EmployeePosition WHERE Salary BETWEEN '50000' AND '100000';`
 
+### Q8. Write a query to find the names of employees that begin with ‘S’.
+`SELECT * FROM EmployeeInfo WHERE EmpFname LIKE 'S%';`
+
+### Q9. Write a query to fetch top 3 records.
+`SELECT * from EmployeePosition ORDER BY SALARY DESC LIMIT 3`
+
+### Q10. Write a query to retrieve the EmpFname and EmpLname in a single column as “FullName”. The first name and the last name must be separated with space.
+`SELECT CONCAT(EmpFname, ' ', EmpLname) AS 'FullName' FROM EmployeeInfo;`
+
+### Q11. Write a query find number of employees whose DOB is between 02/05/1970 to 31/12/1975 and are grouped according to gender
+`SELECT COUNT(*), Gender FROM EmployeeInfo WHERE DOB BETWEEN '02/05/1970 ' AND '31/12/1975' GROUP BY Gender;`
